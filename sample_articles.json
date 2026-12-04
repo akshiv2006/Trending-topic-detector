@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1115,
+    "text": "Government launches initiative to address housing crisis",
+    "source": "DemoNews",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1056,
+    "text": "Company stock surges after positive earnings report",
+    "source": "DemoNews",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1087,
+    "text": "Actor cast in lead role for upcoming superhero film",
+    "source": "CityTimes",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1069,
+    "text": "Study reveals ocean temperatures rising faster than expected",
+    "source": "TechPulse",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1033,
+    "text": "Startup develops faster charging battery technology",
+    "source": "DemoNews",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1092,
+    "text": "Company announces plans to expand EV charging network",
+    "source": "TechPulse",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1004,
+    "text": "AI chatbot passes major reasoning benchmark",
+    "source": "DailyFeed",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1097,
+    "text": "Automaker partners with tech firm on autonomous driving",
+    "source": "DailyFeed",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1072,
+    "text": "Study finds new evidence about origins of universe",
+    "source": "DailyFeed",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1044,
+    "text": "Startup builds faster internet infrastructure for rural areas",
+    "source": "GlobalWire",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1106,
+    "text": "Government announces new policy to boost economic growth",
+    "source": "DemoNews",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1018,
+    "text": "Tennis champion advances to grand slam final",
+    "source": "TechPulse",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1070,
+    "text": "Scientists develop new method for carbon capture",
+    "source": "TechPulse",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1112,
+    "text": "Diplomatic talks aim to ease tensions between nations",
+    "source": "TechPulse",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1105,
+    "text": "New regulations push automakers toward cleaner emissions",
+    "source": "CityTimes",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1058,
+    "text": "Company faces regulatory scrutiny over market practices",
+    "source": "CityTimes",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1103,
+    "text": "Company unveils concept car with futuristic design",
+    "source": "GlobalWire",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1015,
+    "text": "Scientists use machine learning to predict protein structures",
+    "source": "DailyFeed",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1008,
+    "text": "New AI model helps doctors detect diseases earlier",
+    "source": "DemoNews",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1052,
+    "text": "Company faces backlash over layoffs and cost cuts",
+    "source": "DailyFeed",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1104,
+    "text": "Automaker expands production to meet growing demand",
+    "source": "CityTimes",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1017,
+    "text": "Football club signs star striker in record transfer",
+    "source": "GlobalWire",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1002,
+    "text": "Startup launches generative AI tool for developers",
+    "source": "DailyFeed",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1042,
+    "text": "New gadget promises longer battery life for laptops",
+    "source": "CityTimes",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1022,
+    "text": "Cricket board announces new tournament schedule",
+    "source": "GlobalWire",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1064,
+    "text": "Scientists find evidence of ancient life on Mars rocks",
+    "source": "CityTimes",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1065,
+    "text": "Researchers develop new material for renewable energy",
+    "source": "CityTimes",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1107,
+    "text": "Lawmakers debate new bill on healthcare reform",
+    "source": "GlobalWire",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1039,
+    "text": "Company unveils foldable phone with improved display",
+    "source": "GlobalWire",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1027,
+    "text": "Tennis star wins first grand slam title",
+    "source": "CityTimes",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1007,
+    "text": "Study shows LLMs can summarize legal documents accurately",
+    "source": "DemoNews",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1118,
+    "text": "Election campaign heats up ahead of upcoming vote",
+    "source": "DemoNews",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1063,
+    "text": "Study reveals new insights into climate change patterns",
+    "source": "GlobalWire",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1020,
+    "text": "Star player breaks all-time scoring record",
+    "source": "TechPulse",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1038,
+    "text": "New app helps users manage smart home devices",
+    "source": "CityTimes",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1061,
+    "text": "Scientists discover new exoplanet in habitable zone",
+    "source": "GlobalWire",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1110,
+    "text": "Government unveils budget plan for upcoming fiscal year",
+    "source": "CityTimes",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1001,
+    "text": "New artificial intelligence model improves language understanding",
+    "source": "TechPulse",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1082,
+    "text": "Celebrity couple announces engagement at award show",
+    "source": "DemoNews",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1055,
+    "text": "Firm announces partnership to expand supply chain",
+    "source": "CityTimes",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1012,
+    "text": "New neural network architecture beats previous benchmarks",
+    "source": "DemoNews",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1114,
+    "text": "Political leaders clash over proposed tax reforms",
+    "source": "DemoNews",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1049,
+    "text": "Company announces merger to strengthen market position",
+    "source": "DailyFeed",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1090,
+    "text": "Award show honors best films and performances of the year",
+    "source": "CityTimes",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1080,
+    "text": "Music festival announces star-studded lineup for next year",
+    "source": "TechPulse",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1034,
+    "text": "New software update improves device security",
+    "source": "DailyFeed",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1100,
+    "text": "New vehicle model wins award for safety features",
+    "source": "DailyFeed",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1062,
+    "text": "Researchers develop new vaccine for infectious disease",
+    "source": "DailyFeed",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1005,
+    "text": "Tech giant open-sources new deep learning framework",
+    "source": "GlobalWire",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1053,
+    "text": "Startup pivots business model after funding shortage",
+    "source": "GlobalWire",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1016,
+    "text": "India wins an exciting cricket match against Australia",
+    "source": "DemoNews",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1077,
+    "text": "Popular singer announces new world tour dates",
+    "source": "DailyFeed",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1006,
+    "text": "AI agent automates complex coding tasks",
+    "source": "CityTimes",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1060,
+    "text": "Company announces expansion into emerging markets",
+    "source": "DemoNews",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1068,
+    "text": "Researchers develop faster method to detect pollutants",
+    "source": "DailyFeed",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1021,
+    "text": "National team qualifies for world cup finals",
+    "source": "CityTimes",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1085,
+    "text": "Film festival showcases award-winning independent movies",
+    "source": "CityTimes",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1003,
+    "text": "Researchers unveil breakthrough in machine learning efficiency",
+    "source": "DemoNews",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1031,
+    "text": "New smartphone launches with faster processor and camera",
+    "source": "CityTimes",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1089,
+    "text": "Comedian announces new stand-up special on streaming platform",
+    "source": "TechPulse",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1059,
+    "text": "Startup achieves unicorn status after latest funding round",
+    "source": "DemoNews",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1037,
+    "text": "Tech firm launches cloud computing platform update",
+    "source": "CityTimes",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1116,
+    "text": "Lawmakers pass legislation on data privacy protections",
+    "source": "CityTimes",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1079,
+    "text": "Actor wins award for outstanding performance in drama",
+    "source": "TechPulse",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1117,
+    "text": "Government faces criticism over handling of crisis response",
+    "source": "DemoNews",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1093,
+    "text": "Automaker reports record sales for latest quarter",
+    "source": "DailyFeed",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1095,
+    "text": "Car company recalls vehicles over safety concerns",
+    "source": "GlobalWire",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1071,
+    "text": "Researchers discover new species in remote rainforest",
+    "source": "DemoNews",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1028,
+    "text": "Cricket match ends in dramatic last-over finish",
+    "source": "TechPulse",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1050,
+    "text": "Retail giant expands into new international markets",
+    "source": "TechPulse",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1108,
+    "text": "President signs executive order on climate initiatives",
+    "source": "TechPulse",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1040,
+    "text": "Cybersecurity firm warns of new phishing threat",
+    "source": "DailyFeed",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1111,
+    "text": "Lawmakers reach agreement on infrastructure spending bill",
+    "source": "DailyFeed",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1029,
+    "text": "Football league announces expanded playoff format",
+    "source": "GlobalWire",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1101,
+    "text": "Automaker announces plans to phase out gas vehicles",
+    "source": "GlobalWire",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1057,
+    "text": "Business leaders discuss economic outlook at summit",
+    "source": "TechPulse",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1076,
+    "text": "Blockbuster movie breaks opening weekend box office record",
+    "source": "TechPulse",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1120,
+    "text": "Political leaders meet to discuss regional security concerns",
+    "source": "GlobalWire",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1109,
+    "text": "Election officials announce results of closely watched race",
+    "source": "TechPulse",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1075,
+    "text": "Scientists observe rare astronomical event in deep space",
+    "source": "GlobalWire",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1019,
+    "text": "Local team wins championship after dramatic overtime",
+    "source": "CityTimes",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1074,
+    "text": "Research team publishes findings on renewable energy storage",
+    "source": "CityTimes",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1073,
+    "text": "Scientists develop breakthrough treatment for rare disease",
+    "source": "CityTimes",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1010,
+    "text": "Researchers warn about risks of unchecked AI development",
+    "source": "DailyFeed",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1023,
+    "text": "Basketball team clinches playoff spot with buzzer beater",
+    "source": "CityTimes",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1081,
+    "text": "Director reveals plans for long-awaited sequel",
+    "source": "DailyFeed",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1046,
+    "text": "Company reports record quarterly profits amid growth",
+    "source": "GlobalWire",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1014,
+    "text": "AI adoption grows rapidly across enterprise software",
+    "source": "DemoNews",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1024,
+    "text": "Olympic athlete sets new world record in sprint",
+    "source": "DailyFeed",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1041,
+    "text": "Tech company invests in quantum computing research",
+    "source": "DailyFeed",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1051,
+    "text": "Central bank adjusts interest rates amid inflation concerns",
+    "source": "TechPulse",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1047,
+    "text": "Startup raises funding round to expand operations",
+    "source": "CityTimes",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1066,
+    "text": "Study shows link between diet and long-term health",
+    "source": "CityTimes",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1086,
+    "text": "Popular band announces reunion tour after years apart",
+    "source": "GlobalWire",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1096,
+    "text": "Electric vehicle startup unveils affordable new model",
+    "source": "TechPulse",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1091,
+    "text": "Car manufacturer unveils new electric vehicle model",
+    "source": "DailyFeed",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1043,
+    "text": "Software company releases major operating system update",
+    "source": "DemoNews",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1013,
+    "text": "Generative AI tool creates realistic images from text prompts",
+    "source": "DailyFeed",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1088,
+    "text": "Reality show finale draws record viewership numbers",
+    "source": "DemoNews",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1048,
+    "text": "Stock market rallies on strong economic data",
+    "source": "DemoNews",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1078,
+    "text": "Streaming platform releases highly anticipated new series",
+    "source": "DemoNews",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1083,
+    "text": "New album debuts at top of music charts",
+    "source": "GlobalWire",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1035,
+    "text": "Company announces breakthrough in chip manufacturing",
+    "source": "DemoNews",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1067,
+    "text": "Scientists map new region of human genome",
+    "source": "DemoNews",
+    "expected_topic": "Science"
+  },
+  {
+    "id": 1009,
+    "text": "Company unveils AI-powered customer service platform",
+    "source": "CityTimes",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1113,
+    "text": "Government announces new trade agreement with allies",
+    "source": "TechPulse",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1054,
+    "text": "Company launches new product line to boost revenue",
+    "source": "DemoNews",
+    "expected_topic": "Business"
+  },
+  {
+    "id": 1011,
+    "text": "AI startup raises funding to build smarter chatbots",
+    "source": "DemoNews",
+    "expected_topic": "Artificial Intelligence"
+  },
+  {
+    "id": 1094,
+    "text": "New self-driving car technology enters testing phase",
+    "source": "TechPulse",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1025,
+    "text": "Coach announces retirement after decades in football",
+    "source": "DailyFeed",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1119,
+    "text": "Government announces new measures to combat inflation",
+    "source": "GlobalWire",
+    "expected_topic": "Politics"
+  },
+  {
+    "id": 1032,
+    "text": "Tech company unveils next-generation laptop lineup",
+    "source": "DemoNews",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1045,
+    "text": "Tech conference showcases latest innovations in robotics",
+    "source": "TechPulse",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1084,
+    "text": "Streaming service renews hit show for new season",
+    "source": "GlobalWire",
+    "expected_topic": "Entertainment"
+  },
+  {
+    "id": 1102,
+    "text": "Electric car sales surge amid rising fuel prices",
+    "source": "DailyFeed",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1030,
+    "text": "Athlete tests positive, faces suspension from tournament",
+    "source": "GlobalWire",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1036,
+    "text": "Wearable device tracks health metrics in real time",
+    "source": "CityTimes",
+    "expected_topic": "Technology"
+  },
+  {
+    "id": 1026,
+    "text": "Underdog team stuns favorites in major upset",
+    "source": "DemoNews",
+    "expected_topic": "Sports"
+  },
+  {
+    "id": 1098,
+    "text": "Company launches new hybrid vehicle lineup",
+    "source": "DemoNews",
+    "expected_topic": "Automobile"
+  },
+  {
+    "id": 1099,
+    "text": "Car manufacturer invests in battery production facility",
+    "source": "GlobalWire",
+    "expected_topic": "Automobile"
+  }
+]
